@@ -1,6 +1,6 @@
-### Industrial engineer · automation addict
+### Operations, but automated
 
-Doing the same thing over and over and expecting a different result? I'd rather write a script.
+Optimization addict. Doing the same thing over and over and expecting a different result? I'd rather fix the process.
 
 Supply chain, sales ops, product management, e-commerce. Different desks, same habit: the third time I do something by hand, it becomes a tool.
 
